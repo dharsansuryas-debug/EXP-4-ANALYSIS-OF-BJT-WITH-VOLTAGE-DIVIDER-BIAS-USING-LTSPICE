@@ -1,7 +1,12 @@
 # EXP-4-ANALYSIS-OF-BJT-WITH-VOLTAGE-DIVIDER-BIAS-USING-LTSPICE
 Aim: To design and simulate the BJT with voltage divider bias using LTspice.
-Components Required: PC with LTspice software.
+
+Components Required:
+
+PC with LTspice software.
+
 Procedure:
+
 Open LTspice software.
 Go to LTspice and open the File menu.
 Create a new project.
@@ -24,6 +29,7 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 
 
 Simulation Results :
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b416667d-e327-4825-aeaf-01449095af61" />
 
 
 
